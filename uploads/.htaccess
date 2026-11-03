@@ -1,0 +1,9 @@
+# StudHive — Uploads Directory Protection
+# Prevents execution of scripts while allowing legitimate media (images/avatars) to be served
+
+<FilesMatch "(?i)\.(php|phtml|php3|php4|php5|php7|php8|phps|phar|inc|cgi|pl|exe)$">
+    Require all denied
+</FilesMatch>
+
+# Disable directory indexing and CGI execution
+Options -Indexes -ExecCGI

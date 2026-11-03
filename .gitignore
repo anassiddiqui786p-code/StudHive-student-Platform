@@ -1,0 +1,11 @@
+# Environment and Secrets
+.env
+
+# Backups
+backup_*.sql
+
+# System & OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
